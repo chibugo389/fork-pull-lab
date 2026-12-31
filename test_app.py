@@ -9,4 +9,3 @@ def test_username():
 def test_email():
     assert is_valid_email("a@b.com")
     assert not is_valid_email("abc")
-    
